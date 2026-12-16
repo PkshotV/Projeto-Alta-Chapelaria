@@ -58,21 +58,6 @@ chapelaria-maluca/
 │       │   └── worldAtlas.js   # Mapa interativo "Voe pelo Mundo"
 │       └── main.js             # Inicialização e orquestração de eventos
 └── README.md
-```
-
----
-
-## 🚀 Como Executar Localmente
-
-1. Clone este repositório:
-   ```bash
-   git clone [https://github.com/SEU-USUARIO/chapelaria-maluca.git](https://github.com/SEU-USUARIO/chapelaria-maluca.git)
-   ```
-2. Acesse a pasta do projeto:
-   ```bash
-   cd chapelaria-maluca
-   ```
-3. Abra o arquivo `index.html` diretamente no navegador ou utilize a extensão **Live Server** no VS Code.
 
 ---
 
